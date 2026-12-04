@@ -10,3 +10,4 @@
 - 2026-11-15: execCommand insertText returned false while the browser pane was unfocused (document.hasFocus() false). One real click into the title box (computer left_click) gave the page focus; after that the RUNBOOK setBox JS worked for both boxes.
 - 2026-11-23: setBox on the empty description box returned false (execCommand selectAll fails on an empty box); calling el.focus() + execCommand('insertText') alone worked.
 - 2026-12-01: With browser_repl (Playwright-style API), a real locator click into the title box + keyboard ControlOrMeta+A did NOT select the auto-filled title (text got appended); after that click, page.evaluate setBox (execCommand selectAll + insertText) replaced it fine. Runbook JS snippets run as-is inside tab.page.evaluate(async () => {...}).
+- 2026-12-04: The Mac bridge dropped right after clicking Publish; after it reconnected the Studio Shorts list showed the Short as Public. Always verify in the list before any retry.

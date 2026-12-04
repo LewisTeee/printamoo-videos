@@ -193,6 +193,16 @@
    "seconds": 65.77,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2026-12-04",
+   "post_url": "https://printamoo.com/christmas-printable-wall-art/",
+   "keyword": "christmas printable wall art",
+   "title": "Free Christmas Printable Wall Art + Easy Ways to Style It 🎄 #shorts",
+   "youtube_url": "https://youtube.com/shorts/GFp_dp5HC0I",
+   "seconds": 62.7,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -300,6 +310,11 @@
    "date": "2026-12-03",
    "time": "10:25",
    "result": "published Christmas quizzes Short; checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:40",
+   "result": "published Christmas wall art Short; checks: no issues; thumbnail set (Mac disconnected right after Publish click; confirmed Public in Studio after reconnect)"
   }
  ]
 }

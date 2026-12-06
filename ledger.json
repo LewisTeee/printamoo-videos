@@ -213,6 +213,16 @@
    "seconds": 62.8,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2026-12-06",
+   "post_url": "https://printamoo.com/christmas-shopping-list-template/",
+   "keyword": "christmas shopping list",
+   "title": "Free Christmas Shopping List Printables + Easy Ways to Use Them 🎁 #shorts",
+   "youtube_url": "https://youtube.com/shorts/faR9F_Rs3J0",
+   "seconds": 64.47,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -330,6 +340,11 @@
    "date": "2026-12-05",
    "time": "11:58",
    "result": "published Christmas tracing worksheets Short; checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "10:28",
+   "result": "published Christmas shopping list Short; checks: no issues; thumbnail set"
   }
  ]
 }

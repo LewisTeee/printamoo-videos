@@ -233,6 +233,16 @@
    "seconds": 63.03,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2026-12-08",
+   "post_url": "https://printamoo.com/printable-christmas-carols/",
+   "keyword": "printable christmas carols",
+   "title": "Free Printable Christmas Carols + Fun Ways to Sing Them 🎄 #shorts",
+   "youtube_url": "https://youtube.com/shorts/cXeVrh-3d0E",
+   "seconds": 65.97,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -365,6 +375,11 @@
    "date": "2026-12-08",
    "time": "11:05",
    "result": "not published: Mac bridge disconnected before the Studio step (built Christmas carols Short from https://printamoo.com/printable-christmas-carols/, 65.97 s, spec saved as specs/2026-12-08-printable-christmas-carols.json, video on uploads branch); later run should catch up"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:25",
+   "result": "published Christmas carols Short (video built by the 11:05 run, from uploads branch); checks: no issues; thumbnail set"
   }
  ]
 }

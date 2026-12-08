@@ -360,6 +360,11 @@
    "date": "2026-12-07",
    "time": "10:45",
    "result": "published Merry Christmas signs Short; checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:05",
+   "result": "not published: Mac bridge disconnected before the Studio step (built Christmas carols Short from https://printamoo.com/printable-christmas-carols/, 65.97 s, spec saved as specs/2026-12-08-printable-christmas-carols.json, video on uploads branch); later run should catch up"
   }
  ]
 }

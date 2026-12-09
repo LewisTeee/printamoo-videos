@@ -243,6 +243,16 @@
    "seconds": 65.97,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2026-12-09",
+   "post_url": "https://printamoo.com/printable-goal-tracker/",
+   "keyword": "printable goal tracker",
+   "title": "Free Printable Goal Trackers + Easy Ways to Use Them 🎯 #shorts",
+   "youtube_url": "https://youtube.com/shorts/H1l-6fV9lkg",
+   "seconds": 65.7,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -380,6 +390,11 @@
    "date": "2026-12-08",
    "time": "12:25",
    "result": "published Christmas carols Short (video built by the 11:05 run, from uploads branch); checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:28",
+   "result": "published goal trackers Short (New Year resolutions angle); checks: no issues; thumbnail set"
   }
  ]
 }

@@ -273,6 +273,16 @@
    "seconds": 63.47,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2026-12-12",
+   "post_url": "https://printamoo.com/christmas-printable-shapes/",
+   "keyword": "christmas printable shapes",
+   "title": "Free Printable Christmas Shapes + Easy Crafts to Make 🎄 #shorts",
+   "youtube_url": "https://youtube.com/shorts/qtv7QBqpcqc",
+   "seconds": 63.87,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -425,6 +435,11 @@
    "date": "2026-12-11",
    "time": "21:05",
    "result": "published Secret Santa tags Short (late run, 20:55 Bangkok); checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "11:40",
+   "result": "published Christmas printable shapes Short; checks: no issues; thumbnail set"
   }
  ]
 }

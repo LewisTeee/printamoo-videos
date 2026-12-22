@@ -11,3 +11,4 @@
 - 2026-11-23: setBox on the empty description box returned false (execCommand selectAll fails on an empty box); calling el.focus() + execCommand('insertText') alone worked.
 - 2026-12-01: With browser_repl (Playwright-style API), a real locator click into the title box + keyboard ControlOrMeta+A did NOT select the auto-filled title (text got appended); after that click, page.evaluate setBox (execCommand selectAll + insertText) replaced it fine. Runbook JS snippets run as-is inside tab.page.evaluate(async () => {...}).
 - 2026-12-04: The Mac bridge dropped right after clicking Publish; after it reconnected the Studio Shorts list showed the Short as Public. Always verify in the list before any retry.
+- 2026-12-23: First preview call timed out at 2 min mid-download, leaving a truncated kokoro-v1.0.onnx (InvalidProtobuf on build). Run the first build_video.py call with a long timeout; if the onnx is < 325 MB, delete it and re-download.

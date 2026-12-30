@@ -710,6 +710,24 @@
    "date": "2026-12-30",
    "time": "17:02",
    "result": "published dragon masks Short (Lunar New Year angle); checks: no issues; thumbnail set"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "04:10",
+   "result": "INCOMPLETE: uploaded sleep tracker Short as a Studio draft (https://youtube.com/shorts/KrTSIBFu8oY, title 'Free Printable Sleep Trackers + Easy Ways to Use Them 🌙 #shorts'; details, tags, thumbnail set, Public radio selected) but the Mac bridge dropped while Studio checks were running, before Publish. Not published. Next run: finish this draft, do not re-upload."
   }
- ]
+ ],
+ "pending": {
+  "date": "2026-12-31",
+  "youtube_id": "KrTSIBFu8oY",
+  "youtube_url": "https://youtube.com/shorts/KrTSIBFu8oY",
+  "post_url": "https://printamoo.com/sleep-tracker-printable/",
+  "keyword": "sleep tracker printable",
+  "title": "Free Printable Sleep Trackers + Easy Ways to Use Them 🌙 #shorts",
+  "seconds": 62.9,
+  "scenes": 7,
+  "thumbnail": true,
+  "spec": "specs/2026-12-31-sleep-tracker-printable.json",
+  "todo": "Open https://studio.youtube.com/video/KrTSIBFu8oY/edit, confirm checks have no issues, set Visibility to Public and Save (or in the Shorts list). Then move this into videos and delete 'pending'. If the date is no longer 2026-12-31 Bangkok, still publish it as that day's late Short only if no Short exists for the current day; otherwise leave it private and tell the owner."
+ }
 }

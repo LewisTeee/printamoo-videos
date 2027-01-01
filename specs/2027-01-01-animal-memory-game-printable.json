@@ -1,0 +1,97 @@
+{
+ "keyword": "animal memory game",
+ "headline": "Animal Memory",
+ "tagline": "Flip, match & roar",
+ "hook": {
+  "line1": "Print twice. Cut. Flip.",
+  "line2": "New year, new game night.",
+  "tags": [
+   "Toddlers",
+   "Pre-K",
+   "Early readers",
+   "Family night"
+  ]
+ },
+ "scene_label": "HOW TO PLAY",
+ "scenes": [
+  {
+   "image": "img/02.jpg",
+   "title": "6 Jumbo Farm Animal Cards",
+   "tips": [
+    "Moo or oink to keep the pair",
+    "Big cards for tiny hands"
+   ],
+   "say": "Make the animal's sound to keep each pair. Big cards are perfect for the littlest players."
+  },
+  {
+   "image": "img/06.jpg",
+   "title": "9 Arctic Animal Cards",
+   "tips": [
+    "Lay cards on a white blanket",
+    "Waddle like a penguin on a match"
+   ],
+   "say": "Spread the cards on a white blanket like snow, and waddle whenever someone finds a match."
+  },
+  {
+   "image": "img/05.jpg",
+   "title": "16 Zoo Animal Cards",
+   "tips": [
+    "Act out each match",
+    "Others guess the animal first"
+   ],
+   "say": "After each match, act the animal out silently and let everyone else guess it first."
+  },
+  {
+   "image": "img/07.jpg",
+   "title": "12 Mountain Animal Tokens",
+   "tips": [
+    "Round tokens flip easily",
+    "Stack matches into a mountain"
+   ],
+   "say": "These round tokens flip easily. Stack your matches into a tall mountain and compare heights."
+  },
+  {
+   "image": "img/09.jpg",
+   "title": "18 Sea Life Mini Cards",
+   "tips": [
+    "Read the word before you flip",
+    "Builds early reading skills"
+   ],
+   "say": "Read the word out loud before flipping the second card. Sneaky reading practice for preschoolers."
+  },
+  {
+   "image": "img/03.jpg",
+   "title": "16 Desert Cards to Color",
+   "tips": [
+    "Kids color both copies",
+    "Their coloring makes the pairs"
+   ],
+   "say": "Let kids color both copies the same way, so their own artwork becomes part of the game."
+  },
+  {
+   "image": "img/17.jpg",
+   "title": "15 Australian Animal Cards",
+   "tips": [
+    "15 smaller cards for big kids",
+    "Time rounds to beat records"
+   ],
+   "say": "Smaller cards make a trickier round for bigger kids. Time each game and try to beat your record."
+  }
+ ],
+ "tips": {
+  "title": "Before you print",
+  "items": [
+   "Print each page twice to make pairs",
+   "Most sets come in color and B&W"
+  ],
+  "say": "Print each page twice to make pairs, and pick the black and white version to save ink."
+ },
+ "say": {
+  "title": "Free printable animal memory games for the whole family.",
+  "hook": "Print twice, cut, and start flipping.",
+  "end": "Download them all free at printamoo dot com."
+ },
+ "end_sub": "Color & black-and-white versions",
+ "thumb_title": "Animal Memory Games",
+ "thumb_badge": "FREE PRINTABLES"
+}

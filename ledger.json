@@ -483,6 +483,16 @@
    "seconds": 64.9,
    "scenes": 7,
    "thumbnail": true
+  },
+  {
+   "date": "2027-01-02",
+   "post_url": "https://printamoo.com/printable-unicorn-masks/",
+   "keyword": "printable unicorn masks",
+   "title": "Free Printable Unicorn Masks + Easy Ways to Wear Them 🦄 #shorts",
+   "youtube_url": "https://youtube.com/shorts/bgIKnu54Z9A",
+   "seconds": 66.4,
+   "scenes": 7,
+   "thumbnail": true
   }
  ],
  "runs": [
@@ -750,6 +760,11 @@
    "date": "2027-01-02",
    "time": "11:40",
    "result": "INCOMPLETE: built unicorn masks Short (post https://printamoo.com/printable-unicorn-masks/, spec specs/2027-01-02-printable-unicorn-masks.json, 66.4 s, 7 scenes) and pushed it to the uploads branch (v/printable-unicorn-masks.mp4 + -thumb.jpg), but the Mac bridge dropped before YouTube Studio was opened. Nothing uploaded. Next run today: skip picking/building, reuse the uploads branch video and this spec, check Studio for duplicates, then upload."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "12:50",
+   "result": "published unicorn masks Short (finished the 11:40 run: reused uploads-branch video + spec; no duplicate in Studio); checks: no issues; thumbnail set"
   }
  ]
 }
